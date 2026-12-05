@@ -1,0 +1,48 @@
+rm -rf build
+bash -n src/bash/kernel.sh
+bash -n src/bash/main.sh
+mkdir -p build/c
+cc -std=c11 -Wall -Wextra -Wpedantic -O0 src/c/main.c src/c/kernel.c -o build/c/mobile_linux_toolkit
+mkdir -p build/cobol
+cobc -x -free -Wall src/cobol/main.cob src/cobol/kernel.cob -o build/cobol/mobile_linux_toolkit
+bash -n src/bash/kernel.sh
+bash -n src/bash/main.sh
+bash -c 'set -e; source src/bash/kernel.sh; for n in 1 2 5 10 100 1000 10000 100000 1000000; do compute_kernel "$n"; expected=$((n * (n - 1) / 2)); if [ "$KERNEL_RESULT" = "$expected" ]; then echo "PASS N=$n Result=$KERNEL_RESULT"; else echo "FAIL N=$n Result=$KERNEL_RESULT Expected=$expected"; exit 1; fi; done; echo "All Bash kernel tests passed."'
+PASS N=1 Result=0
+PASS N=2 Result=1
+PASS N=5 Result=10
+PASS N=10 Result=45
+PASS N=100 Result=4950
+PASS N=1000 Result=499500
+PASS N=10000 Result=49995000
+PASS N=100000 Result=4999950000
+PASS N=1000000 Result=499999500000
+All Bash kernel tests passed.
+cc -std=c11 -Wall -Wextra -Wpedantic -O0 -Isrc/c tests/c/test_kernel.c src/c/kernel.c -o build/c/test_kernel
+./build/c/test_kernel
+N=1 Result=0 Expected=0 PASS
+N=2 Result=1 Expected=1 PASS
+N=5 Result=10 Expected=10 PASS
+N=10 Result=45 Expected=45 PASS
+N=100 Result=4950 Expected=4950 PASS
+N=1000 Result=499500 Expected=499500 PASS
+N=10000 Result=49995000 Expected=49995000 PASS
+N=100000 Result=4999950000 Expected=4999950000 PASS
+N=1000000 Result=499999500000 Expected=499999500000 PASS
+
+Passed: 9
+Failed: 0
+cobc -x -free -Wall tests/cobol/test_kernel.cob src/cobol/kernel.cob -o build/cobol/test_kernel
+./build/cobol/test_kernel
+PASS N=0000000001 Result=00000000000000000000
+PASS N=0000000002 Result=00000000000000000001
+PASS N=0000000005 Result=00000000000000000010
+PASS N=0000000010 Result=00000000000000000045
+PASS N=0000000100 Result=00000000000000004950
+PASS N=0000001000 Result=00000000000000499500
+PASS N=0000010000 Result=00000000000049995000
+PASS N=0000100000 Result=00000000004999950000
+PASS N=0001000000 Result=00000000499999500000
+Failed tests: 0000000000
+All COBOL kernel tests passed.
+Exit code: 0
