@@ -1,3 +1,4 @@
+import shutil
 #!/usr/bin/env python3
 
 import csv
@@ -49,16 +50,20 @@ for opt in ["O0", "O2", "O3"]:
 
 cobol = str(build / "cobol")
 
-compile_program([
-    "cobc", "-x", "-free", "-Wall",
-    "src/cobol/main.cob",
-    "src/cobol/kernel.cob",
-    "-o", cobol
-])
+if shutil.which("cobc"):
+    compile_program([
+        "cobc", "-x", "-free", "-Wall",
+        "src/cobol/main.cob",
+        "src/cobol/kernel.cob",
+        "-o", cobol
+    ])
+    
+    configurations.append(
+        ("COBOL", "default", [cobol])
+    )
+else:
+    print("SKIP: COBOL compiler unavailable")
 
-configurations.append(
-    ("COBOL", "default", [cobol])
-)
 
 with (output / "environment.txt").open("w") as f:
     f.write(platform.platform() + "\n")
@@ -74,6 +79,9 @@ with (output / "environment.txt").open("w") as f:
         ["cc", "--version"],
         ["cobc", "--version"]
     ]:
+        if not shutil.which(command[0]):
+            f.write(command[0] + ": unavailable\n")
+            continue
         result = subprocess.run(
             command, capture_output=True, text=True
         )
