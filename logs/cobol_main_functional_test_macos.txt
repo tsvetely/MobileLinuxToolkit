@@ -1,0 +1,35 @@
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000): ERROR: Invalid input.
+ 
+Enter iterations (1-1000000): ERROR: Value out of range.
+ 
+Enter iterations (1-1000000): ERROR: Invalid input.
+ 
+Enter iterations (1-1000000): ERROR: Value out of range.
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1
+Computed sum: 0
+Expected sum: 0
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n): ERROR: Enter y or n.
+ 
+Repeat? (y/n):  
+Program terminated.
