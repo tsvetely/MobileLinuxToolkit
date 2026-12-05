@@ -80,5 +80,7 @@ comparable without qualification.
 
 ## 9. Experiment Status
 
-Methodology defined.
-Measurements pending.
+Experiments completed.
+macOS: 100 successful measurements.
+iSH: 80 successful measurements.
+Failed measurements: 0.

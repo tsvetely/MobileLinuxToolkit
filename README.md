@@ -89,7 +89,7 @@ macOS:
 iPhone / iSH:
 
 - 18 successful kernel tests.
-- Performance experiment in progress.
+- 80 successful benchmark measurements.
 - COBOL unavailable in configured repositories.
 
 Total completed functional verification
