@@ -1,0 +1,156 @@
+===== O0 =====
+
+build/benchmark/c_O0:     file format elf32-i386
+
+
+Disassembly of section .init:
+
+Disassembly of section .plt:
+
+Disassembly of section .plt.got:
+
+Disassembly of section .text:
+
+00001abd <compute_kernel>:
+    1abd:	55                   	push   %ebp
+    1abe:	89 e5                	mov    %esp,%ebp
+    1ac0:	83 ec 18             	sub    $0x18,%esp
+    1ac3:	e8 5b 00 00 00       	call   1b23 <__x86.get_pc_thunk.ax>
+    1ac8:	05 c8 24 00 00       	add    $0x24c8,%eax
+    1acd:	8b 45 08             	mov    0x8(%ebp),%eax
+    1ad0:	89 45 e8             	mov    %eax,-0x18(%ebp)
+    1ad3:	8b 45 0c             	mov    0xc(%ebp),%eax
+    1ad6:	89 45 ec             	mov    %eax,-0x14(%ebp)
+    1ad9:	c7 45 f0 00 00 00 00 	movl   $0x0,-0x10(%ebp)
+    1ae0:	c7 45 f4 00 00 00 00 	movl   $0x0,-0xc(%ebp)
+    1ae7:	c7 45 f8 00 00 00 00 	movl   $0x0,-0x8(%ebp)
+    1aee:	c7 45 fc 00 00 00 00 	movl   $0x0,-0x4(%ebp)
+    1af5:	eb 14                	jmp    1b0b <compute_kernel+0x4e>
+    1af7:	8b 45 f8             	mov    -0x8(%ebp),%eax
+    1afa:	8b 55 fc             	mov    -0x4(%ebp),%edx
+    1afd:	01 45 f0             	add    %eax,-0x10(%ebp)
+    1b00:	11 55 f4             	adc    %edx,-0xc(%ebp)
+    1b03:	83 45 f8 01          	addl   $0x1,-0x8(%ebp)
+    1b07:	83 55 fc 00          	adcl   $0x0,-0x4(%ebp)
+    1b0b:	8b 45 f8             	mov    -0x8(%ebp),%eax
+    1b0e:	8b 55 fc             	mov    -0x4(%ebp),%edx
+    1b11:	3b 45 e8             	cmp    -0x18(%ebp),%eax
+    1b14:	89 d0                	mov    %edx,%eax
+    1b16:	1b 45 ec             	sbb    -0x14(%ebp),%eax
+    1b19:	72 dc                	jb     1af7 <compute_kernel+0x3a>
+    1b1b:	8b 45 f0             	mov    -0x10(%ebp),%eax
+    1b1e:	8b 55 f4             	mov    -0xc(%ebp),%edx
+    1b21:	c9                   	leave  
+    1b22:	c3                   	ret    
+
+Disassembly of section .fini:
+===== O2 =====
+
+build/benchmark/c_O2:     file format elf32-i386
+
+
+Disassembly of section .init:
+
+Disassembly of section .plt:
+
+Disassembly of section .plt.got:
+
+Disassembly of section .text:
+
+000018a0 <compute_kernel>:
+    18a0:	55                   	push   %ebp
+    18a1:	57                   	push   %edi
+    18a2:	56                   	push   %esi
+    18a3:	53                   	push   %ebx
+    18a4:	83 ec 0c             	sub    $0xc,%esp
+    18a7:	8b 44 24 24          	mov    0x24(%esp),%eax
+    18ab:	8b 6c 24 20          	mov    0x20(%esp),%ebp
+    18af:	89 44 24 04          	mov    %eax,0x4(%esp)
+    18b3:	09 e8                	or     %ebp,%eax
+    18b5:	74 29                	je     18e0 <compute_kernel+0x40>
+    18b7:	31 c9                	xor    %ecx,%ecx
+    18b9:	31 db                	xor    %ebx,%ebx
+    18bb:	31 c0                	xor    %eax,%eax
+    18bd:	31 d2                	xor    %edx,%edx
+    18bf:	90                   	nop
+    18c0:	01 c8                	add    %ecx,%eax
+    18c2:	8b 7c 24 04          	mov    0x4(%esp),%edi
+    18c6:	89 ee                	mov    %ebp,%esi
+    18c8:	11 da                	adc    %ebx,%edx
+    18ca:	83 c1 01             	add    $0x1,%ecx
+    18cd:	83 d3 00             	adc    $0x0,%ebx
+    18d0:	31 ce                	xor    %ecx,%esi
+    18d2:	31 df                	xor    %ebx,%edi
+    18d4:	09 f7                	or     %esi,%edi
+    18d6:	75 e8                	jne    18c0 <compute_kernel+0x20>
+    18d8:	83 c4 0c             	add    $0xc,%esp
+    18db:	5b                   	pop    %ebx
+    18dc:	5e                   	pop    %esi
+    18dd:	5f                   	pop    %edi
+    18de:	5d                   	pop    %ebp
+    18df:	c3                   	ret    
+    18e0:	8b 54 24 04          	mov    0x4(%esp),%edx
+    18e4:	83 c4 0c             	add    $0xc,%esp
+    18e7:	89 e8                	mov    %ebp,%eax
+    18e9:	5b                   	pop    %ebx
+    18ea:	5e                   	pop    %esi
+    18eb:	5f                   	pop    %edi
+    18ec:	5d                   	pop    %ebp
+    18ed:	c3                   	ret    
+
+Disassembly of section .fini:
+===== O3 =====
+
+build/benchmark/c_O3:     file format elf32-i386
+
+
+Disassembly of section .init:
+
+Disassembly of section .plt:
+
+Disassembly of section .plt.got:
+
+Disassembly of section .text:
+
+000018a0 <compute_kernel>:
+    18a0:	55                   	push   %ebp
+    18a1:	57                   	push   %edi
+    18a2:	56                   	push   %esi
+    18a3:	53                   	push   %ebx
+    18a4:	83 ec 0c             	sub    $0xc,%esp
+    18a7:	8b 44 24 24          	mov    0x24(%esp),%eax
+    18ab:	8b 6c 24 20          	mov    0x20(%esp),%ebp
+    18af:	89 44 24 04          	mov    %eax,0x4(%esp)
+    18b3:	09 e8                	or     %ebp,%eax
+    18b5:	74 29                	je     18e0 <compute_kernel+0x40>
+    18b7:	31 c9                	xor    %ecx,%ecx
+    18b9:	31 db                	xor    %ebx,%ebx
+    18bb:	31 c0                	xor    %eax,%eax
+    18bd:	31 d2                	xor    %edx,%edx
+    18bf:	90                   	nop
+    18c0:	01 c8                	add    %ecx,%eax
+    18c2:	8b 7c 24 04          	mov    0x4(%esp),%edi
+    18c6:	89 ee                	mov    %ebp,%esi
+    18c8:	11 da                	adc    %ebx,%edx
+    18ca:	83 c1 01             	add    $0x1,%ecx
+    18cd:	83 d3 00             	adc    $0x0,%ebx
+    18d0:	31 ce                	xor    %ecx,%esi
+    18d2:	31 df                	xor    %ebx,%edi
+    18d4:	09 f7                	or     %esi,%edi
+    18d6:	75 e8                	jne    18c0 <compute_kernel+0x20>
+    18d8:	83 c4 0c             	add    $0xc,%esp
+    18db:	5b                   	pop    %ebx
+    18dc:	5e                   	pop    %esi
+    18dd:	5f                   	pop    %edi
+    18de:	5d                   	pop    %ebp
+    18df:	c3                   	ret    
+    18e0:	8b 54 24 04          	mov    0x4(%esp),%edx
+    18e4:	83 c4 0c             	add    $0xc,%esp
+    18e7:	89 e8                	mov    %ebp,%eax
+    18e9:	5b                   	pop    %ebx
+    18ea:	5e                   	pop    %esi
+    18eb:	5f                   	pop    %edi
+    18ec:	5d                   	pop    %ebp
+    18ed:	c3                   	ret    
+
+Disassembly of section .fini:
