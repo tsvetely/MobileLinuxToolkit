@@ -1,0 +1,165 @@
+bash -n src/bash/kernel.sh
+bash -n src/bash/main.sh
+BASH_BIN="bash" C_APP="./build/c/mobile_linux_toolkit" COBOL_APP="./build/cobol/mobile_linux_toolkit" bash tests/integration/test_interactive.sh
+
+========================================
+Bash Interactive Tests
+========================================
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+ERROR: Invalid input.
+
+ERROR: Invalid input.
+
+ERROR: Value out of range.
+
+ERROR: Invalid input.
+
+ERROR: Value out of range.
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1
+Computed sum: 0
+Expected sum: 0
+Execution time: 0 us
+Validation: PASS
+
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+ERROR: Enter y or n.
+
+
+Program terminated.
+PASS: Invalid input rejected
+PASS: Out-of-range input rejected
+PASS: Minimum input accepted
+PASS: Minimum result correct
+PASS: Maximum input accepted
+PASS: Maximum result correct
+PASS: Invalid repeat choice rejected
+PASS: Normal termination
+PASS: Both computations validated
+PASS: Application exit code
+
+========================================
+C Interactive Tests
+========================================
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): ERROR: Invalid input.
+
+Enter iterations (1-1000000): ERROR: Invalid input.
+
+Enter iterations (1-1000000): ERROR: Value out of range.
+
+Enter iterations (1-1000000): ERROR: Invalid input.
+
+Enter iterations (1-1000000): ERROR: Value out of range.
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1
+Computed sum: 0
+Expected sum: 0
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 446 us
+Validation: PASS
+
+Repeat? (y/n): ERROR: Enter y or n.
+
+Repeat? (y/n): 
+Program terminated.
+PASS: Invalid input rejected
+PASS: Out-of-range input rejected
+PASS: Minimum input accepted
+PASS: Minimum result correct
+PASS: Maximum input accepted
+PASS: Maximum result correct
+PASS: Invalid repeat choice rejected
+PASS: Normal termination
+PASS: Both computations validated
+PASS: Application exit code
+
+========================================
+COBOL Interactive Tests
+========================================
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000): ERROR: Invalid input.
+ 
+Enter iterations (1-1000000): ERROR: Invalid input.
+ 
+Enter iterations (1-1000000): ERROR: Value out of range.
+ 
+Enter iterations (1-1000000): ERROR: Invalid input.
+ 
+Enter iterations (1-1000000): ERROR: Value out of range.
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1
+Computed sum: 0
+Expected sum: 0
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n): ERROR: Enter y or n.
+ 
+Repeat? (y/n):  
+Program terminated.
+PASS: Invalid input rejected
+PASS: Out-of-range input rejected
+PASS: Minimum input accepted
+PASS: Minimum result correct
+PASS: Maximum input accepted
+PASS: Maximum result correct
+PASS: Invalid repeat choice rejected
+PASS: Normal termination
+PASS: Both computations validated
+PASS: Application exit code
+
+========================================
+Integration Test Summary
+========================================
+Passed: 30
+Failed: 0
+Total: 30
+All interactive integration checks passed.
+Exit code: 0

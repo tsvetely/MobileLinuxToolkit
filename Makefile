@@ -54,6 +54,12 @@ $(COBOL_TEST): tests/cobol/test_kernel.cob src/cobol/kernel.cob | $(COBOL_DIR)
 
 test: test-bash test-c test-cobol
 
+.PHONY: test-interactive
+
+test-interactive: all
+	BASH_BIN="$(BASH)" C_APP="./$(C_APP)" COBOL_APP="./$(COBOL_APP)" $(BASH) tests/integration/test_interactive.sh
+
+
 test-c: $(C_TEST)
 	./$(C_TEST)
 
@@ -83,6 +89,7 @@ help:
 	@echo "make cobol      - Build COBOL application"
 	@echo "make bash       - Validate Bash syntax"
 	@echo "make test       - Run all kernel tests"
+	@echo "make test-interactive - Run interactive integration tests"
 	@echo "make test-c     - Run C kernel tests"
 	@echo "make test-cobol - Run COBOL kernel tests"
 	@echo "make test-bash  - Run Bash kernel tests"
