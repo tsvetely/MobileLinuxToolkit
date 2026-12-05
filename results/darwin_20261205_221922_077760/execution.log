@@ -1,0 +1,2160 @@
+
+Bash N/A N=1000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=1000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=1000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=1000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=1000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=1000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=10000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=10000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=10000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=10000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=10000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=10000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=100000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=100000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=100000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=100000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=100000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=100000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=1000000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=1000000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=1000000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=1000000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=1000000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+Bash N/A N=1000000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+
+Program terminated.
+
+C -O0 N=1000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 3 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=1000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 1 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=1000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 4 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=1000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 4 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=1000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 4 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=1000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 4 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=10000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 12 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=10000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 10 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=10000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 9 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=10000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 7 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=10000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 7 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=10000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 6 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=100000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 72 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=100000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 72 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=100000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 68 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=100000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 68 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=100000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 67 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=100000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 68 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=1000000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 611 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=1000000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 610 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=1000000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 641 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=1000000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 500 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=1000000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 495 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O0 N=1000000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 472 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=10000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=10000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=10000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=10000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=10000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=10000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=100000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=100000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=100000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=100000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=100000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 1 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=100000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O2 N=1000000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 1 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=10000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=10000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=10000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=10000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=10000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=10000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=100000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=100000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=100000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=100000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=100000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 1 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=100000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000000 Run=0 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000000 Run=1 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000000 Run=2 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000000 Run=3 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000000 Run=4 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+C -O3 N=1000000 Run=5 PASS
+==============================
+ MobileLinuxToolkit
+ C Implementation
+ Version 0.1.0
+==============================
+
+Enter iterations (1-1000000): 
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+
+Repeat? (y/n): 
+Program terminated.
+
+COBOL default N=1000 Run=0 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=1000 Run=1 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=1000 Run=2 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=1000 Run=3 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=1000 Run=4 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=1000 Run=5 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 10000 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=10000 Run=0 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=10000 Run=1 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=10000 Run=2 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=10000 Run=3 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=10000 Run=4 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=10000 Run=5 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=100000 Run=0 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=100000 Run=1 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=100000 Run=2 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=100000 Run=3 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 10000 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=100000 Run=4 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=100000 Run=5 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 100000
+Computed sum: 4999950000
+Expected sum: 4999950000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=1000000 Run=0 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 10000 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=1000000 Run=1 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 10000 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=1000000 Run=2 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=1000000 Run=3 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 10000 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=1000000 Run=4 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 10000 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.
+
+COBOL default N=1000000 Run=5 PASS
+================================
+ MobileLinuxToolkit
+ COBOL Implementation
+ Version 0.1.0
+================================
+ 
+Enter iterations (1-1000000):  
+=== COMPUTATION RESULT ===
+Iterations: 1000000
+Computed sum: 499999500000
+Expected sum: 499999500000
+Execution time: 0 us
+Validation: PASS
+ 
+Repeat? (y/n):  
+Program terminated.

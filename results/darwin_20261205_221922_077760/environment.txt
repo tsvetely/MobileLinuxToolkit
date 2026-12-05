@@ -1,0 +1,30 @@
+macOS-27.2.1-arm64-arm-64bit-Mach-O
+Architecture: arm64
+Timer: time.perf_counter_ns
+namespace(implementation='mach_absolute_time()', monotonic=True, adjustable=False, resolution=4.166666666666666e-08)
+Scope: complete application execution
+Warm-up: 1 per configuration and size
+Measured runs: 5
+GNU bash, version 3.2.57(1)-release (arm64-apple-darwin26)
+Copyright (C) 2007 Free Software Foundation, Inc.
+
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+Target: arm64-apple-darwin27.2.0
+Thread model: posix
+InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+
+cobc (GnuCOBOL) 3.2.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+Written by Keisuke Nishida, Roger While, Ron Norman, Simon Sobisch, Edward Hart
+Built     Jul 28 2023 18:42:18
+Packaged  Jul 28 2023 17:02:56 UTC
+C version "Apple LLVM 21.0.0 (clang-2100.3.34.2)"
+
+Bash N/A: bash src/bash/main.sh
+C -O0: build/benchmark/c_O0
+C -O2: build/benchmark/c_O2
+C -O3: build/benchmark/c_O3
+COBOL default: build/benchmark/cobol
