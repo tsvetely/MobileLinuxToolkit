@@ -1,0 +1,12 @@
+=== DEVELOPMENT TOOLS ===
+GNU Make 4.3
+date (GNU coreutils) 8.32
+=== HIGH RESOLUTION DATE ===
+1796496487452046000
+=== INSTALLED PACKAGES ===
+make: GNU make utility to maintain groups of programs
+make: https://www.gnu.org/software/make
+make: 244 KiB
+coreutils: The basic file, shell and text manipulation utilities
+coreutils: https://www.gnu.org/software/coreutils/
+coreutils: 1280 KiB

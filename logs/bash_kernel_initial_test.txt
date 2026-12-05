@@ -1,0 +1,7 @@
+N=1        Result=0               Expected=0               PASS
+N=2        Result=1               Expected=1               PASS
+N=5        Result=10              Expected=10              PASS
+N=10       Result=45              Expected=45              PASS
+N=100      Result=4950            Expected=4950            PASS
+N=1000     Result=499500          Expected=499500          PASS
+N=10000    Result=49995000        Expected=49995000        PASS

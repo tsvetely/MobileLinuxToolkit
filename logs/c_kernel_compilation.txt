@@ -1,0 +1,8 @@
+=== gcc -O0 ===
+Compilation: PASS
+=== gcc -O2 ===
+Compilation: PASS
+=== clang -O0 ===
+Compilation: PASS
+=== clang -O2 ===
+Compilation: PASS

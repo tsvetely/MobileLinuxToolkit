@@ -1,0 +1,12 @@
+
+========== build/c/kernel_clang_O0.o ==========
+00000000 00000120 T compute_kernel
+
+========== build/c/kernel_clang_O2.o ==========
+00000000 00000119 T compute_kernel
+
+========== build/c/kernel_gcc_O0.o ==========
+00000000 00000102 T compute_kernel
+
+========== build/c/kernel_gcc_O2.o ==========
+00000000 00000078 T compute_kernel

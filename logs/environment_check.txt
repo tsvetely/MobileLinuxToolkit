@@ -1,0 +1,32 @@
+=== ENVIRONMENT ===
+Sat Dec  5 18:41:05 UTC 2026
+Linux localhost 4.20.69-ish SUPER AWESOME May 20 2023 23:41:32 i686 Linux
+i686
+NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.14.3
+PRETTY_NAME="Alpine Linux v3.14"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://bugs.alpinelinux.org/"
+=== TIMING ===
+1796496065
+=== AVAILABLE TOOLS ===
+/bin/bash
+/usr/bin/gcc
+/usr/bin/clang
+cobc: NOT FOUND
+/usr/bin/objdump
+/usr/bin/file
+make: NOT FOUND
+=== BASH VERSION ===
+GNU bash, version 5.1.16(1)-release (i586-alpine-linux-musl)
+=== CLANG VERSION ===
+Alpine clang version 11.1.0
+Target: i586-alpine-linux-musl
+Thread model: posix
+InstalledDir: /usr/bin
+=== COBOL PACKAGES ===
+=== STORAGE ===
+Filesystem                Size      Used Available Use% Mounted on
+/private/var/mobile/Library/Mobile\040Documents/com~apple~CloudDocs/Documents
+                        475.9G    248.5G    227.4G  52% /mnt/export

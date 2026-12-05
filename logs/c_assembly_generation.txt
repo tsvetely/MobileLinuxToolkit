@@ -1,0 +1,8 @@
+=== gcc -O0 ===
+Assembly generation: PASS
+=== gcc -O2 ===
+Assembly generation: PASS
+=== clang -O0 ===
+Assembly generation: PASS
+=== clang -O2 ===
+Assembly generation: PASS

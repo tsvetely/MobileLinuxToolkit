@@ -1,0 +1,21 @@
+=== PACKAGE REPOSITORIES ===
+# This file contains pinned repositories managed by iSH. If the /ish directory
+# exists, iSH uses the metadata stored in it to keep this file up to date (by
+# overwriting the contents on boot.)
+http://apk.ish.app/v3.14-2023-05-19/main
+http://apk.ish.app/v3.14-2023-05-19/community
+=== PACKAGE ARCHITECTURE ===
+x86
+=== GCC VERSION ===
+gcc (Alpine 10.3.1_git20210424) 10.3.1 20210424
+=== HIGH RESOLUTION TIMER ===
+1796496268.867779
+1796496268.976376
+=== OBJDUMP VERSION ===
+GNU objdump (GNU Binutils) 2.35.2
+=== FILE VERSION ===
+file-5.40
+magic file from /usr/share/misc/magic
+=== AVAILABLE PACKAGES ===
+make-4.3-r0
+coreutils-8.32-r2

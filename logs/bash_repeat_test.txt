@@ -1,0 +1,25 @@
+==============================
+ MobileLinuxToolkit
+ Bash Implementation
+ Version 0.1.0
+==============================
+
+
+=== COMPUTATION RESULT ===
+Iterations: 1000
+Computed sum: 499500
+Expected sum: 499500
+Execution time: 233355 us
+Validation: PASS
+
+
+
+=== COMPUTATION RESULT ===
+Iterations: 10000
+Computed sum: 49995000
+Expected sum: 49995000
+Execution time: 2342230 us
+Validation: PASS
+
+
+Program terminated.

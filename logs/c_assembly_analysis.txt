@@ -1,0 +1,278 @@
+
+========== build/assembly/kernel_clang_O0.s ==========
+	.text
+	.intel_syntax noprefix
+	.file	"kernel.c"
+	.globl	compute_kernel                  # -- Begin function compute_kernel
+	.p2align	4, 0x90
+	.type	compute_kernel,@function
+compute_kernel:                         # @compute_kernel
+# %bb.0:
+	push	ebp
+	mov	ebp, esp
+	push	esi
+	sub	esp, 20
+	mov	eax, dword ptr [ebp + 8]
+	mov	ecx, dword ptr [ebp + 12]
+	mov	dword ptr [ebp - 12], 0
+	mov	dword ptr [ebp - 16], 0
+	mov	dword ptr [ebp - 20], 0
+	mov	dword ptr [ebp - 24], 0
+.LBB0_1:                                # =>This Inner Loop Header: Depth=1
+	mov	eax, dword ptr [ebp - 24]
+	mov	ecx, dword ptr [ebp - 20]
+	mov	edx, dword ptr [ebp + 8]
+	mov	esi, dword ptr [ebp + 12]
+	sub	eax, edx
+	sbb	ecx, esi
+	jae	.LBB0_4
+	jmp	.LBB0_2
+.LBB0_2:                                #   in Loop: Header=BB0_1 Depth=1
+	mov	eax, dword ptr [ebp - 24]
+	mov	ecx, dword ptr [ebp - 20]
+	mov	edx, dword ptr [ebp - 16]
+	mov	esi, dword ptr [ebp - 12]
+	add	edx, eax
+	adc	esi, ecx
+	mov	dword ptr [ebp - 16], edx
+	mov	dword ptr [ebp - 12], esi
+# %bb.3:                                #   in Loop: Header=BB0_1 Depth=1
+	mov	eax, dword ptr [ebp - 20]
+	add	dword ptr [ebp - 24], 1
+	adc	eax, 0
+	mov	dword ptr [ebp - 20], eax
+	jmp	.LBB0_1
+.LBB0_4:
+	mov	eax, dword ptr [ebp - 16]
+	mov	edx, dword ptr [ebp - 12]
+	add	esp, 20
+	pop	esi
+	pop	ebp
+	ret
+.Lfunc_end0:
+	.size	compute_kernel, .Lfunc_end0-compute_kernel
+                                        # -- End function
+	.ident	"Alpine clang version 11.1.0"
+	.section	".note.GNU-stack","",@progbits
+	.addrsig
+
+========== build/assembly/kernel_clang_O2.s ==========
+	.text
+	.intel_syntax noprefix
+	.file	"kernel.c"
+	.globl	compute_kernel                  # -- Begin function compute_kernel
+	.p2align	4, 0x90
+	.type	compute_kernel,@function
+compute_kernel:                         # @compute_kernel
+# %bb.0:
+	push	ebp
+	push	ebx
+	push	edi
+	push	esi
+	sub	esp, 8
+	mov	edx, dword ptr [esp + 28]
+	mov	ecx, dword ptr [esp + 32]
+	mov	eax, edx
+	or	eax, ecx
+	je	.LBB0_1
+# %bb.2:
+	mov	esi, edx
+	mov	ebx, edx
+	mov	edi, ecx
+	add	esi, -1
+	adc	edi, -1
+	add	ebx, -2
+	mov	eax, esi
+	adc	ecx, -1
+	mul	ebx
+	mov	dword ptr [esp + 4], eax        # 4-byte Spill
+	mov	eax, edi
+	mov	dword ptr [esp], edx            # 4-byte Spill
+	mul	ebx
+	mov	ebx, eax
+	mov	eax, esi
+	mov	ebp, edx
+	mov	esi, dword ptr [esp + 4]        # 4-byte Reload
+	add	ebx, dword ptr [esp]            # 4-byte Folded Reload
+	adc	ebp, 0
+	mul	ecx
+	add	eax, ebx
+	adc	edx, ebp
+	imul	ecx, edi
+	add	ecx, edx
+	shld	ecx, eax, 31
+	shld	eax, esi, 31
+	add	eax, dword ptr [esp + 28]
+	adc	ecx, dword ptr [esp + 32]
+	add	eax, -1
+	adc	ecx, -1
+	jmp	.LBB0_3
+.LBB0_1:
+	xor	eax, eax
+	xor	ecx, ecx
+.LBB0_3:
+	mov	edx, ecx
+	add	esp, 8
+	pop	esi
+	pop	edi
+	pop	ebx
+	pop	ebp
+	ret
+.Lfunc_end0:
+	.size	compute_kernel, .Lfunc_end0-compute_kernel
+                                        # -- End function
+	.ident	"Alpine clang version 11.1.0"
+	.section	".note.GNU-stack","",@progbits
+	.addrsig
+
+========== build/assembly/kernel_gcc_O0.s ==========
+	.file	"kernel.c"
+	.intel_syntax noprefix
+	.text
+	.globl	compute_kernel
+	.type	compute_kernel, @function
+compute_kernel:
+.LFB0:
+	.cfi_startproc
+	push	ebp
+	.cfi_def_cfa_offset 8
+	.cfi_offset 5, -8
+	mov	ebp, esp
+	.cfi_def_cfa_register 5
+	sub	esp, 24
+	call	__x86.get_pc_thunk.ax
+	add	eax, OFFSET FLAT:_GLOBAL_OFFSET_TABLE_
+	mov	eax, DWORD PTR 8[ebp]
+	mov	DWORD PTR -24[ebp], eax
+	mov	eax, DWORD PTR 12[ebp]
+	mov	DWORD PTR -20[ebp], eax
+	mov	DWORD PTR -16[ebp], 0
+	mov	DWORD PTR -12[ebp], 0
+	mov	DWORD PTR -8[ebp], 0
+	mov	DWORD PTR -4[ebp], 0
+	jmp	.L2
+.L3:
+	mov	eax, DWORD PTR -8[ebp]
+	mov	edx, DWORD PTR -4[ebp]
+	add	DWORD PTR -16[ebp], eax
+	adc	DWORD PTR -12[ebp], edx
+	add	DWORD PTR -8[ebp], 1
+	adc	DWORD PTR -4[ebp], 0
+.L2:
+	mov	eax, DWORD PTR -8[ebp]
+	mov	edx, DWORD PTR -4[ebp]
+	cmp	eax, DWORD PTR -24[ebp]
+	mov	eax, edx
+	sbb	eax, DWORD PTR -20[ebp]
+	jc	.L3
+	mov	eax, DWORD PTR -16[ebp]
+	mov	edx, DWORD PTR -12[ebp]
+	leave
+	.cfi_restore 5
+	.cfi_def_cfa 4, 4
+	ret
+	.cfi_endproc
+.LFE0:
+	.size	compute_kernel, .-compute_kernel
+	.section	.text.__x86.get_pc_thunk.ax,"axG",@progbits,__x86.get_pc_thunk.ax,comdat
+	.globl	__x86.get_pc_thunk.ax
+	.hidden	__x86.get_pc_thunk.ax
+	.type	__x86.get_pc_thunk.ax, @function
+__x86.get_pc_thunk.ax:
+.LFB1:
+	.cfi_startproc
+	mov	eax, DWORD PTR [esp]
+	ret
+	.cfi_endproc
+.LFE1:
+	.ident	"GCC: (Alpine 10.3.1_git20210424) 10.3.1 20210424"
+	.section	.note.GNU-stack,"",@progbits
+
+========== build/assembly/kernel_gcc_O2.s ==========
+	.file	"kernel.c"
+	.intel_syntax noprefix
+	.text
+	.p2align 4
+	.globl	compute_kernel
+	.type	compute_kernel, @function
+compute_kernel:
+.LFB0:
+	.cfi_startproc
+	push	ebp
+	.cfi_def_cfa_offset 8
+	.cfi_offset 5, -8
+	push	edi
+	.cfi_def_cfa_offset 12
+	.cfi_offset 7, -12
+	push	esi
+	.cfi_def_cfa_offset 16
+	.cfi_offset 6, -16
+	push	ebx
+	.cfi_def_cfa_offset 20
+	.cfi_offset 3, -20
+	sub	esp, 12
+	.cfi_def_cfa_offset 32
+	mov	eax, DWORD PTR 36[esp]
+	mov	ebp, DWORD PTR 32[esp]
+	mov	DWORD PTR 4[esp], eax
+	or	eax, ebp
+	je	.L4
+	xor	ecx, ecx
+	xor	ebx, ebx
+	xor	eax, eax
+	xor	edx, edx
+	.p2align 4,,10
+	.p2align 3
+.L3:
+	add	eax, ecx
+	mov	edi, DWORD PTR 4[esp]
+	mov	esi, ebp
+	adc	edx, ebx
+	add	ecx, 1
+	adc	ebx, 0
+	xor	esi, ecx
+	xor	edi, ebx
+	or	edi, esi
+	jne	.L3
+	add	esp, 12
+	.cfi_remember_state
+	.cfi_def_cfa_offset 20
+	pop	ebx
+	.cfi_restore 3
+	.cfi_def_cfa_offset 16
+	pop	esi
+	.cfi_restore 6
+	.cfi_def_cfa_offset 12
+	pop	edi
+	.cfi_restore 7
+	.cfi_def_cfa_offset 8
+	pop	ebp
+	.cfi_restore 5
+	.cfi_def_cfa_offset 4
+	ret
+	.p2align 4,,10
+	.p2align 3
+.L4:
+	.cfi_restore_state
+	mov	edx, DWORD PTR 4[esp]
+	add	esp, 12
+	.cfi_def_cfa_offset 20
+	mov	eax, ebp
+	pop	ebx
+	.cfi_restore 3
+	.cfi_def_cfa_offset 16
+	pop	esi
+	.cfi_restore 6
+	.cfi_def_cfa_offset 12
+	pop	edi
+	.cfi_restore 7
+	.cfi_def_cfa_offset 8
+	pop	ebp
+	.cfi_restore 5
+	.cfi_def_cfa_offset 4
+	ret
+	.cfi_endproc
+.LFE0:
+	.size	compute_kernel, .-compute_kernel
+	.ident	"GCC: (Alpine 10.3.1_git20210424) 10.3.1 20210424"
+	.section	.note.GNU-stack,"",@progbits
